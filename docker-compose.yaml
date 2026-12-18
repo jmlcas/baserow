@@ -12,4 +12,3 @@ services:
             - '8200:80'
             - '8243:443'
         restart: unless-stopped
-        
